@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+node_modules/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite*
+backups/
+*.xlsx
+migration_data.sql
+*.zip
+.DS_Store
